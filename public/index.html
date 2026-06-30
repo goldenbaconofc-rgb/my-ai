@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta name="theme-color" content="#050505">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <title>My AI • v2.0</title>
+
+    <meta name="author" content="Mostafa Mohamed Abdelshafy">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Google Material Symbols -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+</head>
+
+<body>
+
+<!-- Dark overlay -->
+<div id="overlay"></div>
+
+<!-- Sidebar -->
+<aside id="sidebar">
+
+    <div class="sidebar-top">
+
+        <h2>My AI</h2>
+
+    </div>
+
+    <button onclick="newChat()">
+        <span class="material-symbols-outlined">add</span>
+        New Chat
+    </button>
+
+    <button>
+        <span class="material-symbols-outlined">search</span>
+        Search Chats
+    </button>
+
+    <button onclick="downloadChat()">
+        <span class="material-symbols-outlined">download</span>
+        Download Chat
+    </button>
+
+    <button>
+        <span class="material-symbols-outlined">settings</span>
+        Settings
+    </button>
+
+    <div class="recent-title">
+        Recent Chats
+    </div>
+
+    <div id="recentChats">
+
+        <div class="recent-chat">
+            No chats yet
+        </div>
+
+    </div>
+
+</aside>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Header -->
+    <header>
+
+        <button id="menuBtn">
+
+            <span class="material-symbols-outlined">
+                menu
+            </span>
+
+        </button>
+
+        <h1>My AI</h1>
+
+    </header>
+
+    <!-- Chat -->
+    <main id="chat" class="chat">
+
+</main>
+
+    <!-- Input -->
+    <div class="input-area">
+
+        <input
+            id="prompt"
+            type="text"
+            autocomplete="off"
+            placeholder="Message My AI..."
+        >
+
+        <button id="sendBtn" onclick="send()">
+
+            <span class="material-symbols-outlined">
+                arrow_right_alt
+            </span>
+
+        </button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        © 2025 Mostafa Mohamed Abdelshafy • All Rights Reserved
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
